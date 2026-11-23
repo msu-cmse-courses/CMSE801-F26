@@ -315,14 +315,14 @@ parts:
       title: Day 24
       sections:
       - file: Day-24/Day-24_Pre-Class_MonteCarlo-STUDENT
-#       - file: Day-24/Day-24_In-Class_TravelingSalesperson-STUDENT
-#       - url: https://raw.githubusercontent.com/msu-cmse-courses/cmse801-supplemental/main/Day-24/michigan_cities.csv
-#         title: michigan_cities.csv 
+      - file: Day-24/Day-24_In-Class_TravelingSalesperson-STUDENT
+      - url: https://raw.githubusercontent.com/msu-cmse-courses/cmse801-supplemental/main/Day-24/michigan_cities.csv
+        title: michigan_cities.csv 
 
-#     - file: Day-25/Day-25.md
-#       title: Day 25
-#       sections:
-#       - file: Day-25/Day-25_Pre-class_DataFitting-STUDENT
+    - file: Day-25/Day-25.md
+      title: Day 25
+      sections:
+      - file: Day-25/Day-25_Pre-class_DataFitting-STUDENT
 #       # - file: Day-25/Day-25_In-Class_MarkovChainMonteCarlo-STUDENT
 
 
